@@ -4,9 +4,9 @@ permissions:
   contents: write
 
 on:
-  workflow_dispatch:
   push:
-    branches:
+    branches: [main]
+  # workflow_dispatch:
       - '**'
 
 jobs:
