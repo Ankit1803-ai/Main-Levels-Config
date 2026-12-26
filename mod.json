@@ -1,5 +1,5 @@
 {
-	"geode": "6.0.0",
+	"geode": "6.2.0",
 	"early-load": true,
 	"gd": {
 		"win": "2.2091",
